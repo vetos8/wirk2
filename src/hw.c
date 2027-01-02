@@ -259,7 +259,7 @@ static void draw_fight_map(const Fighter fighters[2], int phase, int phase_timer
         map_number_center(192, 48, fighters[1].combo, 2, BANK_WHITE, 2);
     }
     if (phase == PHASE_INTRO) {
-        map_panel(8, 7, 14, 4);
+        map_panel(8, 6, 14, 5);
         if (phase_timer > 60) {
             map_text_center(120, 56, "ROUND", BANK_WHITE, 1);
             map_number_center(120, 64, round_number, 1, BANK_YELLOW, 2);
@@ -267,7 +267,7 @@ static void draw_fight_map(const Fighter fighters[2], int phase, int phase_timer
             map_text_center(120, 64, "FIGHT!", BANK_RED, 2);
         }
     } else if (phase == PHASE_ROUND_OVER) {
-        map_panel(7, 7, 16, 5);
+        map_panel(7, 6, 16, 6);
         map_text_center(120, 56, "K.O.", BANK_RED, 2);
         map_text_center(120, 80, round_winner == 0 ? "CAT WINS" : "DOG WINS", BANK_WHITE, 1);
     }
@@ -278,7 +278,7 @@ static void draw_fight_map(const Fighter fighters[2], int phase, int phase_timer
     }
     if (paused) {
         map_fill_tiles(0, 0, 30, 20, UI_BLACK, BANK_WHITE);
-        map_panel(5, 6, 20, 7);
+        map_panel(5, 5, 20, 9);
         map_text_center(120, 56, "PAUSED", BANK_YELLOW, 2);
         map_text_center(120, 80, "START: RESUME", BANK_WHITE, 1);
         map_text_center(120, 96, "SELECT: TITLE", BANK_GRAY, 1);
@@ -292,13 +292,13 @@ static void draw_title_map(int difficulty, int training) {
     map_text(136, 8, "DOGS", BANK_WHITE, 3);
     map_text_center(120, 40, "VS", BANK_RED, 2);
     map_text_center(120, 56, "ALPHA ARENA", BANK_YELLOW, 1);
-    map_panel(5, 9, 20, 11);
-    map_text(48, 80, "START: FIGHT", BANK_WHITE, 1);
-    if (training) map_text(48, 96, "MODE: TRAINING", BANK_CYAN, 1);
-    else map_text(48, 96, difficulty == 1 ? "CPU: NORMAL" : (difficulty == 0 ? "CPU: EASY" : "CPU: HARD"), BANK_YELLOW, 1);
-    map_text(48, 112, "A PUNCH B KICK", BANK_GRAY, 1);
-    map_text(48, 128, "L SPECIAL R BLOCK", BANK_GRAY, 1);
-    map_text(48, 144, "ARROWS MOVE+JUMP", BANK_GRAY, 1);
+    map_panel(5, 8, 20, 12);
+    map_text(48, 72, "START: FIGHT", BANK_WHITE, 1);
+    if (training) map_text(48, 88, "MODE: TRAINING", BANK_CYAN, 1);
+    else map_text(48, 88, difficulty == 1 ? "CPU: NORMAL" : (difficulty == 0 ? "CPU: EASY" : "CPU: HARD"), BANK_YELLOW, 1);
+    map_text(48, 104, "A PUNCH B KICK", BANK_GRAY, 1);
+    map_text(48, 120, "L SPECIAL R BLOCK", BANK_GRAY, 1);
+    map_text(48, 136, "ARROWS MOVE+JUMP", BANK_GRAY, 1);
 }
 
 static void draw_match_map(int match_winner) {

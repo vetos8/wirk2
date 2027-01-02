@@ -1,0 +1,10 @@
+node_modules/
+dist/
+/cats-vs-dogs.gba
+.tools/
+__pycache__/
+*.pyc
+*.o
+*.elf
+*.map
+.DS_Store

@@ -1,0 +1,50 @@
+#ifndef COLORS_H
+#define COLORS_H
+
+/* Source palette indices used by the offline asset generator and FX mapper. */
+enum {
+    COL_BLACK = 0,
+    COL_WHITE,
+    COL_SKY_TOP,
+    COL_SKY_MID,
+    COL_SKY_LOW,
+    COL_MOON,
+    COL_MOON_SHADE,
+    COL_CITY_DARK,
+    COL_CITY_MID,
+    COL_WINDOW,
+    COL_FLOOR_DARK,
+    COL_FLOOR_MID,
+    COL_FLOOR_LINE,
+    COL_RED,
+    COL_RED_DARK,
+    COL_CAT,
+    COL_CAT_LIGHT,
+    COL_CAT_DARK,
+    COL_CAT_EYE,
+    COL_DOG,
+    COL_DOG_LIGHT,
+    COL_DOG_DARK,
+    COL_COLLAR,
+    COL_GREEN,
+    COL_YELLOW,
+    COL_ORANGE,
+    COL_CYAN,
+    COL_PANEL,
+    COL_BORDER,
+    COL_HIT_WHITE,
+    COL_HIT_YELLOW,
+    COL_HIT_ORANGE,
+    COL_HIT_RED,
+    COL_SHADOW,
+    COL_GRAY,
+    COL_BLUE,
+    COL_BLUE_LIGHT,
+    COL_PURPLE,
+    COL_BROWN,
+    COL_PINK,
+    COL_DARK_PURPLE,
+    COL_COUNT
+};
+
+#endif

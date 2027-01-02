@@ -1,0 +1,16 @@
+{
+  "name": "cats-vs-dogs-gba",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An original cats-versus-dogs fighting game for the Game Boy Advance.",
+  "scripts": {
+    "build": "node tools/build.mjs"
+  },
+  "devDependencies": {
+    "romdev-platform-gba": "0.14.5"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

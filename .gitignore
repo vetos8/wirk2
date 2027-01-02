@@ -1,6 +1,5 @@
 node_modules/
 dist/
-/cats-vs-dogs.gba
 .tools/
 __pycache__/
 *.pyc
